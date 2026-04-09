@@ -1,0 +1,9 @@
+# Sprint 3 Report Summary
+
+This MVP focuses on a student support system for beginner university students. The problem being addressed is that many students feel overloaded by deadlines, study pressure, and the number of different systems they need to use. The design response was to reduce complexity instead of adding more functionality. For that reason, the MVP uses a single DOM and only three cards. Each card represents a distinct support path: study planning, wellbeing support, and resource guidance.
+
+The information architecture is intentionally shallow. The page begins with a short introduction that explains the purpose of the interface. A small overview strip reinforces the target user and core hypothesis. The main interaction area is the row of three cards. Each card contains a short explanation, a small list of benefits, a current action panel, and one interaction button. This creates a predictable pattern across the system and makes the interface easier to understand on both desktop and mobile screens.
+
+The design decisions were guided by the assumption that first year students benefit from interfaces that are visually clear and low effort. Rather than presenting many menu items or large navigation structures, the design offers one action at a time. The visual style also supports this aim by using a card based layout, soft background contrast, strong headings, and clear interactive buttons. These choices were made to support readability, responsiveness, and ease of use.
+
+The hypothesis behind the MVP is that if students are shown only a small number of relevant support actions in a clear card layout, they will feel less overwhelmed and more confident about what to do next. The current version supports this by reducing options and emphasising direct actions. This MVP is not intended to be a full website. Its purpose is to establish a clear card system template that can later expand into a broader team project.
